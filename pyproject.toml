@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sitecheck-cli"
+version = "1.0.0"
+description = "CLI en Python para monitorizar disponibilidad HTTP, latencia y caducidad de certificados SSL."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Iris Chacón Romero", email = "irischaconromero@gmail.com" }]
+
+[project.scripts]
+sitecheck = "sitecheck.cli:main"
